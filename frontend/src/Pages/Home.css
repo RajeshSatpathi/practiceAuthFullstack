@@ -1,0 +1,139 @@
+/* GENERAL THEME COLORS */
+:root {
+  --black: #0d0d0d;
+  --dark-gray: #1a1a1a;
+  --gray: #cccccc;
+  --yellow: #f4c20d;
+}
+
+.home {
+  font-family: "Inter", sans-serif;
+  color: var(--gray);
+  background: var(--black);
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 10%;
+  background: var(--dark-gray);
+  flex-wrap: wrap;
+  border-bottom: 2px solid #222;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  color: var(--yellow);
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  color: var(--gray);
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.hero-btn {
+  background: var(--yellow);
+  padding: 12px 25px;
+  color: var(--black);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #ffd84d;
+}
+
+.hero-image img {
+  width: 380px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+/* FEATURES SECTION */
+.features {
+  padding: 60px 10%;
+  background: var(--black);
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  color: var(--yellow);
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  padding: 25px;
+  flex: 1 1 250px;
+  background: var(--dark-gray);
+  color: var(--gray);
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.feature-card h3 {
+  color: var(--yellow);
+  margin-bottom: 10px;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0,0,0,0.5);
+}
+
+/* CTA */
+.cta {
+  background: var(--yellow);
+  padding: 60px 10%;
+  text-align: center;
+  border-radius: 12px;
+  width: 80%;
+  margin: 50px auto;
+  color: var(--black);
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: var(--black);
+  color: var(--yellow);
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #333;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .features-grid {
+    flex-direction: column;
+  }
+}
